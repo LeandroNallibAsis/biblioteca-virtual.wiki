@@ -127,7 +127,7 @@ Aplicación web monolítica ligera de gestión bibliotecaria que comprende:
   - Christian Di Guardi (Asesor Técnico Complementario).
   - Fernando Juárez (Evaluador y Coordinador).
 
-```text
+
 PROYECTO
 └── Leandro Nallib Asis – Desarrollador Full-Stack & Scrum Master
     ├── Planificación y documentación
