@@ -34,4 +34,4 @@
 * 12. [Anexo I - Contratos](https://github.com/LeandroNallibAsis/biblioteca-virtual/wiki/Home/_edit#12-anexo-i---contratos)
 * 13. [Anexo II – Minutas de Reunión y Comunicaciones](https://github.com/LeandroNallibAsis/biblioteca-virtual/wiki/Home/_edit#13-anexo-ii--minutas-de-reuni%C3%B3n-y-comunicaciones)
 * 14. [Anexo III – Documentos de Control de Cambios](https://github.com/LeandroNallibAsis/biblioteca-virtual/wiki/Home/_edit#14-anexo-iii--documentos-de-control-de-cambios)
-* 15. [Anexo IV – Otros Documentos y Enlaces](https://github.com/LeandroNallibAsis/biblioteca-virtual/wiki/Home/_edit#15-anexo-iv--otros-documentos-y-enlaces)
+* 15.. [Anexo IV – Otros Documentos y Enlaces](https://github.com/LeandroNallibAsis/biblioteca-virtual/wiki/Home/_edit#15-anexo-iv--otros-documentos-y-enlaces)
