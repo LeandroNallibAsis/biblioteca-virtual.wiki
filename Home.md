@@ -139,19 +139,187 @@ PROYECTO
             ├── Prof. Christian Di Guardi
             └── Prof. Fernando Juárez
 
-<html>
-<body>
-<!--StartFragment--><html><head></head><body><h3 data-path-to-node="4" style="font-family: &quot;Google Sans&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important; margin-left: 0px !important; margin-right: 0px !important;">3.2. Proveedores y Subcontratistas</h3><p data-path-to-node="5" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important; margin-left: 0px !important; margin-right: 0px !important;"><span style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important; margin-left: 0px !important; margin-right: 0px !important;">No aplica.</span><span style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important; margin-left: 0px !important; margin-right: 0px !important;"> Proyecto individual con software de código abierto y hardware propio.</span></p><h3 data-path-to-node="6" style="font-family: &quot;Google Sans&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important; margin-left: 0px !important; margin-right: 0px !important;">3.3. Matriz de Asignación de Responsabilidades (RACI)</h3>
-Paquete de Trabajo / Entregable | Leandro Asis (Alumno) | Prof. Yamil Alvarado | Prof. Christian Di Guardi | Prof. Fernando Juárez
--- | -- | -- | -- | --
-Plan de Gestión (PMI) y Cronograma | R / A | A | C | I
-Definición y Trazabilidad de HU | R / A | A | C | I
-Desarrollo Backend (API REST y BD) | R | I | C | I
-Desarrollo Frontend (UI / Interacción) | R | I | C | I
-Pruebas de Integración y Validaciones | R | A | C | I
-Gestión de GitHub (Projects, Wiki, Develop) | R | A | C | A
-Demostración Presencial y Defensa Oral | R | A | A | A
+### 3.2. Proveedores y Subcontratistas
+No aplica. Proyecto individual con software de código abierto y hardware propio.
 
-<p data-path-to-node="8" style="--animation-duration: 553ms; font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important; margin-left: 0px !important; margin-right: 0px !important;"><i data-path-to-node="8" data-index-in-node="0" class="" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important; margin-left: 0px !important; margin-right: 0px !important;">(Referencias: R = Responsable de ejecución, A = Aprobador final, C = Consultado, I = Informado).</i></p><h2 data-path-to-node="10" style="font-family: &quot;Google Sans&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important; margin-left: 0px !important; margin-right: 0px !important;">4. Cronograma de Proyecto</h2></body></html><!--EndFragment-->
-</body>
-</html>
+### 3.3. Matriz de Asignación de Responsabilidades (RACI)
+| Paquete de Trabajo / Entregable | Leandro Asis (Alumno) | Prof. Yamil Alvarado | Prof. Christian Di Guardi | Prof. Fernando Juárez |
+| --- | --- | --- | --- | --- |
+| **Plan de Gestión (PMI) y Cronograma** | R / A | A | C | I |
+| **Definición y Trazabilidad de HU** | R / A | A | C | I |
+| **Desarrollo Backend (API REST y BD)** | R | I | C | I |
+| **Desarrollo Frontend (UI / Interacción)** | R | I | C | I |
+| **Pruebas de Integración y Validaciones** | R | A | C | I |
+| **Gestión de GitHub (Projects, Wiki, Develop)** | R | A | C | A |
+| **Demostración Presencial y Defensa Oral** | R | A | A | A |
+
+*(Referencias: R = Responsable de ejecución, A = Aprobador final, C = Consultado, I = Informado).*
+
+---
+
+## 4. Cronograma de Proyecto
+
+### 4.1. Gráfico Gantt y Planificación de Sprints
+La planificación se distribuye en 6 Sprints sincrónicos acordados en el Plan de Acción oficial, con fecha de cierre y corte de commits los días domingo a las 23:59 hs:
+
+| ID | Actividad / Sprint | Fecha Inicio | Fecha Fin | Entregable Clave | Dependencia | Estado |
+| --- | --- | --- | --- | --- | --- | --- |
+| **ACT-01** | Sprint 1: Inicio y Definición del Proyecto | 08/09/2026 | 18/09/2026 | Product Backlog inicial, alcance, repositorio GitHub creado. | - | Aprobado |
+| **ACT-02** | Sprint 2: Planificación e Historias de Usuario | 19/09/2026 | 02/10/2026 | Historias de usuario detalladas, criterios de aceptación, servidor base. | ACT-01 | Aprobado |
+| **ACT-03** | Sprint 3: Desarrollo del Primer Incremento | 03/10/2026 | 16/10/2026 | CRUD Catálogo Libros, Búsqueda, Stock inicial, commits periódicos. | ACT-02 | Revisado |
+| **ACT-04** | Sprint 4: Socios, Préstamos y Alertas | 17/10/2026 | 30/10/2026 | CRUD Socios, Préstamos atómicos, Alertas morosidad (HU 3.4). | ACT-03 | En Curso |
+| **ACT-05** | Sprint 5: Robustez Técnica y Retrospectiva | 31/10/2026 | 13/11/2026 | Validaciones API, `PRAGMA foreign_keys = ON`, seed corregido. | ACT-04 | Planificado |
+| **ACT-06** | Sprint 6: Cierre de Acompañamiento y Defensa | 14/11/2026 | 27/11/2026 | Wiki completa, merge final a main, preparación de presentación. | ACT-05 | Planificado |
+
+### 4.2. Hitos del Proyecto
+| ID | Hito Principal | Fecha Límite | Criterio de Cumplimiento |
+| --- | --- | --- | --- |
+| **HIT-01** | Definición y Aprobación de Alcance | 18/09/2026 | Repositorio activo, PMI base y Product Backlog aprobados por cátedra. |
+| **HIT-02** | Planificación de Sprints y Backlog | 02/10/2026 | Historias de usuario formalizadas con criterios de aceptación en Markdown. |
+| **HIT-03** | Primer Incremento Funcional Demostrado | 16/10/2026 | Módulo de Catálogo funcional presentado en encuentro presencial. |
+| **HIT-04** | Segundo Incremento: Préstamos y Socios | 30/10/2026 | Flujo de préstamos y devoluciones validado sin inconsistencias de stock. |
+| **HIT-05** | Integridad y Estabilidad de Sistema | 13/11/2026 | Validaciones de backend verificadas, tests manuales superados al 100%. |
+| **HIT-06** | Cierre de Acompañamiento y Defensa Oral | 27/11/2026 | Defensa presencial del proyecto funcional y repositorio consolidado. |
+
+---
+
+## 5. Presupuesto del Proyecto (Gestión de Costos)
+El proyecto es de carácter académico y se desarrolla utilizando recursos tecnológicos disponibles por el alumno.
+
+### 5.1. Estructura de Desglose de Costos
+| Rubro | Concepto | Costo estimado (ARS) |
+| --- | --- | --- |
+| **1.0** | Recursos Humanos (90 horas hombre de desarrollo y gestión Scrum) | $720.000 |
+| **2.0** | Infraestructura (Amortización de PC, internet y energía eléctrica) | $85.000 |
+| **3.0** | Software y Plataformas (Licencias de código abierto y GitHub Free) | $0 |
+| **4.0** | Reserva de Contingencia / Gastos incrementales de proyecto | $80.500 ($25.000 e/e) |
+| **TOTAL** | **Presupuesto Total del Proyecto (Línea Base de Costos / BAC)** | **$885.500 ARS** |
+
+### 5.2. Línea de Base de Costos (Presupuesto)
+La Línea de Base de Costos (BAC) queda valorizada en **$885.500 ARS** comprendiendo la dedicación horaria académica y el uso de infraestructura preexistente. En términos de desembolso monetario incremental directo en efectivo, el gasto real proyectado es de **$25.000 ARS** (aprox. $15 USD) para contingencias operativas menores.
+
+### 5.3. Control y Monitoreo del Presupuesto
+El control del costo se efectúa midiendo las horas efectivas insumidas en cada Sprint frente a las horas presupuestadas (15 horas por semana), asegurando que el esfuerzo se mantenga dentro de los límites planificados y no se incurra en desvíos temporales que eleven el costo de oportunidad.
+
+---
+
+## 6. Registro y Gestión de Riesgos
+
+### 6.1. Matriz de Evaluación Cualitativa y Cuantitativa
+| ID | Riesgo Identificado | Prob. | Imp. | Severidad | Disparador (Trigger) |
+| --- | --- | --- | --- | --- | --- |
+| **RSG-01** | Ausencia o incompatibilidad del entorno Node.js/SQLite en computadoras del laboratorio presencial. | Media (2) | Alto (3) | Crítico (6) | PC del laboratorio sin dependencias instaladas o puertos bloqueados. |
+| **RSG-02** | Incumplimiento del horario límite de commits semanales fijado por la cátedra (domingos 23:59 hs). | Media (2) | Alto (3) | Crítico (6) | Falta de commits registrados el domingo a la medianoche. |
+| **RSG-03** | Inconsistencia de integridad referencial en SQLite por falta de activación forzada de foreign keys. | Media (2) | Medio (2) | Moderado (4) | Creación de préstamos con socios inexistentes o eliminación física de libros prestados. |
+| **RSG-04** | Error de ejecución en script de inicialización (`seed.js`) al ser probado desde cero por los evaluadores. | Media (2) | Alto (3) | Crítico (6) | Mensaje *no such table: libros* al ejecutar *npm run seed* en repo recién clonado. |
+| **RSG-05** | Fallas de codificación de caracteres en GitHub (tildes rotas en archivos Markdown). | Baja (1) | Bajo (1) | Leve (1) | Visualización de caracteres extraños en títulos o descripciones del repositorio. |
+| **RSG-06** | Complejidad técnica imprevista en lógica de transacciones o reportes que demore el cronograma. | Media (2) | Alto (3) | Crítico (6) | Desvío superior a 3 días respecto a la fecha de finalización del Sprint. |
+
+### 6.2. Planes de Mitigación y Contingencia
+| ID | Estrategia | Plan de Mitigación (Preventivo) | Plan de Contingencia (Correctivo) |
+| --- | --- | --- | --- |
+| **RSG-01** | Mitigar / Transferir | Notificar con antelación a la docente la lista de software para el laboratorio. Llevar equipo portátil propio. | Disponer de un pendrive con Node.js portable, código descargado y base de datos con datos de prueba. |
+| **RSG-02** | Mitigar | Fijar como rutina el congelamiento y push de commits los domingos a las 20:00 hs (4h de margen). | Si ocurre falla de conexión, generar commit local fechado y documentar el incidente en minuta. |
+| **RSG-03** | Evitar | Incluir `PRAGMA foreign_keys = ON;` inmediatamente tras abrir la conexión en `database.js`. | Implementar validaciones del lado del servidor que verifiquen existencia previa. |
+| **RSG-04** | Evitar | Asegurar que `seed.js` verifique y cree la estructura de tablas de forma síncrona/secuencial. | Actualizar el README indicando la secuencia exacta de comandos y adjuntar verificación automática. |
+| **RSG-05** | Mitigar | Forzar codificación UTF-8 pura en el editor para todos los archivos. | Reemplazar caracteres dañados y re-commitear con mensaje de saneamiento. |
+| **RSG-06** | Mitigar | Desglosar funcionalidades complejas en Historias de Usuario atómicas. | Recurrir al Comité de Control de Cambios para ajustar el alcance del Sprint. |
+
+---
+
+## 7. Control de Cambios
+
+### 7.1. Comité de Control de Cambios
+El Comité de Control de Cambios está conformado por:
+- Leandro Nallib Asis (Desarrollador / Solicitante).
+- Prof. Mónica Yamil Alvarado (Docente Titular / Evaluadora).
+- Prof. Christian Di Guardi (Asesor Técnico).
+- Prof. Fernando Juárez (Coordinación).
+
+### 7.2. Procedimiento de Control de Cambios
+1. **Identificación:** Se detecta una solicitud de cambio a partir de una retroalimentación docente presencial o por correo.
+2. **Registro:** Se documenta el cambio propuesto en el Anexo III (Control de Cambios) y se actualiza el Product Backlog.
+3. **Análisis de Impacto:** Se evalúa la incidencia sobre el cronograma, la arquitectura de código y la línea base de costos.
+4. **Aprobación:** La docente a cargo aprueba formalmente la inclusión del cambio en el siguiente Sprint.
+5. **Implementación y Trazabilidad:** Se crea una rama `feature/nombre-del-cambio`, se realizan los commits correspondientes y se vincula el Pull Request a la historia de usuario en el tablero Kanban.
+
+---
+
+## 8. Comunicaciones Interpersonales en el Proyecto
+| Canal / Evento | Emisor | Receptor | Frecuencia | Medio | Registro / Evidencia |
+| --- | --- | --- | --- | --- | --- |
+| **Encuentro Presencial de Seguimiento** | Estudiante / Docente | Docentes / Estudiante | Semanal / Quincenal (Viernes 15:50 hs) | Presencial en Sede ISBH | Minutas de Reunión (Anexo II) y firma de planilla de seguimiento. |
+| **Cierre Semanal de Entregas** | Estudiante | Cátedra evaluadora | Semanal (Domingos 23:59 hs) | Repositorio GitHub | Historial de commits en rama `develop` / `main`. |
+| **Gestión Ágil de Tareas** | Estudiante | Cátedra / Interesados | Continuo | GitHub Projects (Kanban) | Tarjetas de Historias de Usuario en estados Todo / In Progress / Done. |
+| **Consultas y Novedades Formales** | Estudiante / Docentes | Docentes / Estudiante | Asíncrono según necesidad | Correo Electrónico Institucional | Hilos de correo archivados como minutas complementarias. |
+
+---
+
+## 9. Plan de Pruebas y Aceptación
+| ID | Módulo / Funcionalidad | Caso de Prueba | Resultado Esperado | Criterio de Aceptación | Mecanismo |
+| --- | --- | --- | --- | --- | --- |
+| **PRB-01** | Catálogo de Libros (CRUD) | Alta de libro con ISBN repetido o título vacío. | El sistema rechaza la solicitud tanto en frontend como con HTTP 400 en API. | No se insertan registros incompletos ni ISBNs duplicados. | Demostración presencial y test de API. |
+| **PRB-02** | Control de Stock al Prestar | Intento de préstamo de un ejemplar cuyo `stock_disponible` es igual a 0. | El sistema bloquea el préstamo e informa que no hay copias disponibles. | El stock no sufre modificaciones negativas. | Prueba funcional con datos de seed. |
+| **PRB-03** | Devolución de Ejemplar | Devolución de un préstamo activo de un libro. | El estado pasa a 'Devuelto', se guarda la fecha actual y `stock_disponible` se incrementa en 1. | Stock y estados actualizados de forma atómica en SQLite. | Verificación en base de datos. |
+| **PRB-04** | Eliminación de Libro / Socio | Intento de eliminación de socio o libro con préstamo activo. | Se impide el borrado con alerta clara de restricción. | Se preserva la integridad del historial de préstamos. | Prueba en UI y backend. |
+| **PRB-05** | Alertas de Vencimiento | Visualización de préstamos con fecha mayor a 15 días. | La fila se resalta en color rojo con indicación de atraso. | Cumplimiento del criterio visual de HU 3.4. | Inspección visual en UI. |
+
+---
+
+## 10. Gestión de Subcontratistas
+No aplica al tratarse de un proyecto académico individual.
+
+---
+
+## 11. Logística y Entorno de Ejecución
+- **Lugar de desarrollo habitual:** Estación de trabajo particular del alumno con acceso a herramientas de desarrollo.
+- **Entorno de presentación presencial:** Laboratorio de informática del ISBH o computadora portátil del alumno.
+- **Requerimientos de software necesarios para demostración:**
+  - Node.js versión LTS (v18 o superior).
+  - Git para sincronización de repositorio.
+  - Navegador web compatible (Google Chrome, Firefox o Microsoft Edge).
+  - Terminal de comandos con permisos de ejecución de Node.js.
+
+---
+
+## 12. Anexo I - Contratos
+No aplica por tratarse de un proyecto de evaluación académica.
+
+---
+
+## 13. Anexo II – Minutas de Reunión y Comunicaciones
+- **Minuta 1: Sprint 1 - Inicio y Definición (18/09/2026)**  
+  *Participantes:* Leandro Nallib Asis, Mónica Yamil Alvarado.  
+  *Temas tratados:* Presentación de la idea del sistema de Biblioteca Virtual, fundamentación bajo metodología Scrum individual, aprobación del alcance inicial y creación del repositorio oficial en GitHub.
+
+- **Minuta 2: Sprint 2 - Planificación y Product Backlog (02/10/2026)**  
+  *Participantes:* Leandro Nallib Asis, Mónica Yamil Alvarado.  
+  *Temas tratados:* Revisión de las Historias de Usuario, definición de criterios de aceptación y acuerdos sobre el diseño de la base de datos en SQLite. Se acuerda iniciar el desarrollo del módulo de catálogo de libros.
+
+- **Minuta 3: Sprint 3 - Seguimiento Presencial del Primer Incremento (16/10/2026)**  
+  *Participantes:* Leandro Nallib Asis, Mónica Yamil Alvarado, Christian Di Guardi, Fernando Juárez.  
+  *Logros reconocidos:* Repositorio creado, documentación base elaborada, organización lograda y utilización inicial de ramas.  
+  *Acuerdos y solicitudes de cátedra formalizadas:*
+  - PMI: Ajustar horarios a los encuentros presenciales acordados (viernes 15:50 hs) y corte semanal de commits los domingos a las 23:59 hs.
+  - Gantt: Alineado a las fechas de los 6 Sprints del Plan de Acción.
+  - Costos y Riesgos: Desarrollar en profundidad la gestión de costos presupuestarios y la gestión de riesgos con mitigaciones.
+  - Repositorio: Implementar GitHub Project (Kanban) y GitHub Wiki.
+
+- **Minuta Complementaria: Reporte Técnico de Asesoría (17/10/2026)**  
+  *Emisor:* Prof. Christian Di Guardi.  
+  *Aportes y recomendaciones técnicas adoptadas:* Corregir `seed.js`, robustecer la API con rechazo HTTP 400, activar `PRAGMA foreign_keys = ON;` y normalizar codificación UTF-8.
+
+---
+
+## 14. Anexo III – Documentos de Control de Cambios
+- **Solicitud CC-01 (17/10/2026):** Adecuación del cronograma a Sprints oficiales, formalización de presupuesto y mitigación de riesgos presenciales. *Estado:* Aprobado e Implementado.
+- **Solicitud CC-02 (17/10/2026):** Adopción de rama `develop` y flujo GitFlow estándar con corte los domingos a las 23:59 hs. *Estado:* Aprobado e Implementado.
+
+---
+
+## 15. Anexo IV – Otros Documentos y Enlaces
+- **Repositorio de GitHub:** [biblioteca-virtual](https://github.com/LeandroNallibAsis/biblioteca-virtual.git)
+- **Product Backlog y Trazabilidad:** Archivo `historias_de_usuario.md` en la raíz del proyecto.
+- **Documentación en la Nube:** [Carpeta Google Drive Oficial](https://drive.google.com/drive/folders/1Um9Vl5dBuFflwhE02sFL_Qz-B1nTBtRn?usp=sharing)
+- **Tablero Ágil:** GitHub Projects (Kanban de Sprints).
+- **Wiki del Proyecto:** GitHub Wiki institucional con versión integral del PMI.
