@@ -1,6 +1,6 @@
 * TABLA DE CONTENIDOS
-* 1.. [Introducción](https://github.com/LeandroNallibAsis/biblioteca-virtual/wiki/Home/_edit#1-introducci%C3%B3n)
-* 2.. [Descripción General](https://github.com/LeandroNallibAsis/biblioteca-virtual/wiki/Home/_edit#2-descripci%C3%B3n-general)
+* 1.. [Introducción]
+* 2.. [Descripción General]
 * 2.1. [Necesidades de Negocio del Cliente](https://github.com/LeandroNallibAsis/biblioteca-virtual/wiki/Home/_edit#21-necesidades-de-negocio-del-cliente)
 * 2.2. [Entorno](https://github.com/LeandroNallibAsis/biblioteca-virtual/wiki/Home/_edit#22-entorno)
 * 2.3. [Descripción de Producto o Servicio](https://github.com/LeandroNallibAsis/biblioteca-virtual/wiki/Home/_edit#23-descripci%C3%B3n-de-producto-o-servicio)
